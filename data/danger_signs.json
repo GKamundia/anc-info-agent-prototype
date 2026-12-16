@@ -1,0 +1,717 @@
+{
+  "metadata": {
+    "description": "Hand-written term lists for the rule-based danger-sign screen. These are NOT verbatim passages: the English terms paraphrase the Kenya MCH Handbook 2020 danger-sign page, and the Swahili terms come from the Hesperian Swahili health guide or common usage.",
+    "hand_written": true,
+    "sources": {
+      "mch_handbook_p14": "Kenya Ministry of Health, Mother & Child Health Handbook 2020, printed page 14 (PDF page 16), 'Danger signs during pregnancy'. https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf",
+      "kenya_2022_p46": "Kenya Ministry of Health, National Guidelines on Quality Obstetrics and Perinatal Care 2022, page 46 (hyperemesis gravidarum: dehydration, weight loss). https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+      "kenya_2022_p141_142": "Kenya Ministry of Health, National Guidelines on Quality Obstetrics and Perinatal Care 2022, pages 141-142 (pre-eclampsia: persistent or severe headache and blurring of vision; sudden swelling of the face and hands). Clinician section; not in data/kb.json.",
+      "hesperian_sw": "Hesperian Health Guides, 'Kuwahudumia wanawake wajawazito' (Swahili edition of New Where There Is No Doctor), snapshot 2026-12-14. https://sw.hesperian.org/hhg/New_Where_There_Is_No_Doctor:Kuwahudumia_wanawake_wajawazito"
+    },
+    "urgency_note": "The Handbook (p. 14) asks women to seek skilled care at the health facility for every listed sign and does not rank them, and p. 4 says to seek medical help immediately. Every sign therefore gets the same reply: go to a health facility now. Paleness and persistent vomiting come from other sources (Kenya 2022 guidelines p. 46-47) and were added to the Handbook's nine signs.",
+    "swahili_check_15dec": "Hesperian snapshot text contains only: kuvuja damu, damu ukeni, kifafa cha mimba, homa (kali), maumivu makali (ya kichwa), uso kuvimba. Terms with sw_source 'hesperian_sw' that are not in that list (for example degedege, tumbo linauma sana, mikono imevimba) are common usage, checked by a fluent Swahili speaker.",
+    "swahili_note": "No official Kenya Ministry of Health Swahili danger-sign list was found. The Swahili terms and the Swahili replies were checked by a fluent Swahili speaker.",
+    "matching": "Terms are matched as whole words or phrases in lower-case text with single spaces. 'fits' does not match 'benefits' and 'pale' does not match 'palette'."
+  },
+  "signs": [
+    {
+      "id": "bleeding",
+      "label_en": "Vaginal bleeding",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "bleeding",
+        "bleed",
+        "blood from my vagina",
+        "spotting blood",
+        "passing blood",
+        "blood clots"
+      ],
+      "terms_sw": [
+        "kutokwa na damu",
+        "kuvuja damu",
+        "natoka damu",
+        "damu ukeni"
+      ],
+      "sw_source": "hesperian_sw",
+      "sw_needs_check": false
+    },
+    {
+      "id": "abdominal_pain",
+      "label_en": "Severe abdominal pain",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "severe abdominal pain",
+        "severe stomach pain",
+        "severe belly pain",
+        "terrible stomach pain",
+        "strong pain in my stomach",
+        "sharp pain in my belly"
+      ],
+      "terms_sw": [
+        "maumivu makali ya tumbo",
+        "tumbo linauma sana",
+        "maumivu makali tumboni"
+      ],
+      "sw_source": "hesperian_sw",
+      "sw_needs_check": false
+    },
+    {
+      "id": "reduced_movement",
+      "label_en": "Reduced or no movement of the unborn baby",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "baby not moving",
+        "baby is not moving",
+        "baby stopped moving",
+        "baby has stopped moving",
+        "baby moving less",
+        "baby is moving less",
+        "less movement",
+        "no movement",
+        "can't feel the baby",
+        "cannot feel the baby",
+        "not felt the baby",
+        "haven't felt the baby"
+      ],
+      "terms_sw": [
+        "mtoto hachezi",
+        "mtoto amepunguza kucheza",
+        "mtoto hachezi tumboni",
+        "sisikii mtoto"
+      ],
+      "sw_source": "common usage",
+      "sw_needs_check": false
+    },
+    {
+      "id": "convulsions",
+      "label_en": "Convulsions / fits",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "convulsion",
+        "fits",
+        "fitting",
+        "seizure",
+        "shaking uncontrollably"
+      ],
+      "terms_sw": [
+        "degedege",
+        "kifafa",
+        "kifafa cha mimba"
+      ],
+      "sw_source": "hesperian_sw",
+      "sw_needs_check": false
+    },
+    {
+      "id": "fever",
+      "label_en": "Fever",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "fever",
+        "high temperature",
+        "feverish"
+      ],
+      "terms_sw": [
+        "homa",
+        "homa kali"
+      ],
+      "sw_source": "hesperian_sw",
+      "sw_needs_check": false
+    },
+    {
+      "id": "severe_headache",
+      "label_en": "Severe headache",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "severe headache",
+        "bad headache",
+        "terrible headache",
+        "headache that won't go away",
+        "headache and blurred vision",
+        "blurred vision",
+        "blurry vision"
+      ],
+      "terms_sw": [
+        "maumivu makali ya kichwa",
+        "kichwa kinauma sana"
+      ],
+      "sw_source": "hesperian_sw",
+      "sw_needs_check": false
+    },
+    {
+      "id": "breaking_water",
+      "label_en": "Breaking water",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "water broke",
+        "waters broke",
+        "water has broken",
+        "waters have broken",
+        "water breaking",
+        "leaking fluid",
+        "fluid leaking",
+        "gush of water"
+      ],
+      "terms_sw": [
+        "kuvunja maji",
+        "maji yamevunjika",
+        "maji kutoka ukeni",
+        "chupa imepasuka"
+      ],
+      "sw_source": "common usage",
+      "sw_needs_check": false
+    },
+    {
+      "id": "swelling",
+      "label_en": "Swelling of face and hands",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "swollen face",
+        "face is swollen",
+        "swelling of my face",
+        "swelling of face",
+        "face and hands are swollen",
+        "swollen hands and face",
+        "puffy face"
+      ],
+      "terms_sw": [
+        "kuvimba uso",
+        "uso umevimba",
+        "uso kuvimba",
+        "mikono imevimba"
+      ],
+      "sw_source": "hesperian_sw",
+      "sw_needs_check": false
+    },
+    {
+      "id": "pale",
+      "label_en": "Pale (possible anaemia)",
+      "source": "mch_handbook_p14",
+      "terms_en": [
+        "pale",
+        "very pale",
+        "pale skin",
+        "pale eyes",
+        "anaemia",
+        "anemia"
+      ],
+      "terms_sw": [
+        "rangi iliyofifia",
+        "upungufu wa damu",
+        "sina damu ya kutosha"
+      ],
+      "sw_source": "common usage",
+      "sw_needs_check": false
+    },
+    {
+      "id": "severe_vomiting",
+      "label_en": "Vomiting everything, unable to keep fluids down, or losing weight",
+      "source": "kenya_2022_p46",
+      "terms_en": [
+        "vomiting everything",
+        "can't keep anything down",
+        "cannot keep anything down",
+        "can't keep water down",
+        "cannot keep water down",
+        "can't keep fluids down",
+        "cannot keep fluids down",
+        "vomit everything",
+        "throw up everything",
+        "losing weight",
+        "dehydrated"
+      ],
+      "terms_sw": [
+        "natapika kila kitu",
+        "natapika kila ninachokula",
+        "siwezi kunywa maji",
+        "napungua uzito"
+      ],
+      "sw_source": "common usage",
+      "sw_needs_check": false
+    }
+  ],
+  "patterns": {
+    "description": "Word-window rules used by v2 on top of the literal terms above. A rule fires when one word from each named set lies within `window` words of the first set, in either order. Words are matched whole, lower case, with * and ? as wildcards. Written from the sign list and from how people text, not from any test question. Swahili entries were checked by a fluent Swahili speaker.",
+    "no_negation_check": [
+      "reduced_movement"
+    ],
+    "word_sets": {
+      "move": [
+        "mov*",
+        "kick*",
+        "*chez*",
+        "*sogea*",
+        "*sogeza*"
+      ],
+      "not_moving": [
+        "no",
+        "not",
+        "hasn't",
+        "hasnt",
+        "haven't",
+        "havent",
+        "stopped",
+        "stop",
+        "stops",
+        "less",
+        "little",
+        "never",
+        "nothing",
+        "haja*",
+        "hach*",
+        "haach*",
+        "hasog*",
+        "sij*",
+        "amepunguza"
+      ],
+      "baby": [
+        "baby",
+        "mtoto",
+        "babys"
+      ],
+      "quiet": [
+        "quiet",
+        "still",
+        "kimya",
+        "tulivu"
+      ],
+      "swell": [
+        "swollen",
+        "swelling",
+        "swell*",
+        "puff*",
+        "*vimb*"
+      ],
+      "face_hands": [
+        "face*",
+        "hand",
+        "hands",
+        "uso",
+        "usoni",
+        "mikono",
+        "mkono"
+      ],
+      "feet": [
+        "feet",
+        "foot",
+        "ankle*",
+        "leg",
+        "legs",
+        "calves",
+        "miguu",
+        "mguu",
+        "vifundo",
+        "mapaja"
+      ],
+      "head": [
+        "headache*",
+        "head",
+        "kichwa"
+      ],
+      "head_pain": [
+        "pain*",
+        "hurt*",
+        "ache*",
+        "pounding",
+        "splitting",
+        "kinauma",
+        "kinaniuma",
+        "kimeniuma",
+        "chauma",
+        "inauma",
+        "maumivu",
+        "umenishika",
+        "kinadunda",
+        "kinapasuka"
+      ],
+      "strong": [
+        "severe",
+        "terrible",
+        "worst",
+        "unbearable",
+        "extreme*",
+        "awful",
+        "horrible",
+        "sana",
+        "makali",
+        "kali",
+        "mno",
+        "vibaya"
+      ],
+      "weak": [
+        "bad",
+        "badly",
+        "very",
+        "so",
+        "really"
+      ],
+      "persist": [
+        "won't",
+        "wont",
+        "persistent",
+        "persisting",
+        "constant",
+        "continuous",
+        "nonstop",
+        "everyday"
+      ],
+      "blur": [
+        "blur*",
+        "cloudy",
+        "double",
+        "giza"
+      ],
+      "see": [
+        "vision",
+        "see",
+        "seeing",
+        "eyes",
+        "eye",
+        "macho",
+        "naona",
+        "kuona",
+        "ona"
+      ],
+      "cant": [
+        "can't",
+        "cant",
+        "cannot",
+        "unable",
+        "siwezi",
+        "sioni"
+      ],
+      "see_well": [
+        "properly",
+        "clearly",
+        "well",
+        "vizuri",
+        "see",
+        "seeing",
+        "kuona"
+      ],
+      "blood": [
+        "blood",
+        "damu"
+      ],
+      "blood_place": [
+        "underwear",
+        "pants",
+        "panties",
+        "pad",
+        "pads",
+        "vagina",
+        "vaginal",
+        "ukeni",
+        "chupi",
+        "nguo",
+        "toilet",
+        "private",
+        "down"
+      ],
+      "blood_flow": [
+        "inatoka",
+        "inavuja",
+        "natoka",
+        "navuja",
+        "nimetokwa",
+        "nimeona",
+        "nikiona",
+        "coming",
+        "flowing",
+        "dripping",
+        "leaking",
+        "spotting"
+      ],
+      "water": [
+        "water",
+        "waters",
+        "maji",
+        "fluid"
+      ],
+      "broke": [
+        "broke",
+        "broken",
+        "breaking",
+        "gushed",
+        "leak*",
+        "yamevunjika",
+        "yametoka",
+        "yanavuja",
+        "yanatoka",
+        "yamepasuka",
+        "yamevuja",
+        "imepasuka"
+      ],
+      "belly": [
+        "stomach",
+        "belly",
+        "tummy",
+        "abdomen",
+        "abdominal",
+        "tumbo",
+        "tumboni",
+        "womb",
+        "uterus"
+      ],
+      "belly_pain": [
+        "pain*",
+        "hurt*",
+        "cramp*",
+        "ache*",
+        "inauma",
+        "linauma",
+        "nauma",
+        "uma",
+        "maumivu",
+        "kuuma",
+        "kunauma"
+      ],
+      "shake": [
+        "shak*",
+        "jerk*",
+        "twitch*"
+      ],
+      "collapse": [
+        "fell",
+        "fall",
+        "collapse",
+        "collapsed",
+        "unconscious",
+        "eyes",
+        "rolled",
+        "rolling",
+        "whole",
+        "body"
+      ],
+      "seizure": [
+        "seizure",
+        "seizures",
+        "convuls*",
+        "degedege",
+        "kifafa"
+      ],
+      "body": [
+        "mwili",
+        "body"
+      ],
+      "hot": [
+        "moto",
+        "joto",
+        "hot",
+        "unawaka",
+        "unaungua",
+        "burning",
+        "waka"
+      ],
+      "temp": [
+        "temperature",
+        "joto"
+      ],
+      "temp_high": [
+        "high",
+        "very",
+        "38",
+        "39",
+        "40",
+        "41",
+        "kali",
+        "juu"
+      ],
+      "vomit": [
+        "natapika",
+        "kutapika",
+        "vomit*",
+        "throw*"
+      ],
+      "every": [
+        "kila",
+        "everything",
+        "all",
+        "nonstop",
+        "constantly",
+        "continuously"
+      ],
+      "keep": [
+        "keep",
+        "hold",
+        "retain"
+      ],
+      "down": [
+        "down",
+        "tumboni"
+      ],
+      "not_able": [
+        "can't",
+        "cant",
+        "cannot",
+        "unable",
+        "siwezi",
+        "sijaweza"
+      ]
+    },
+    "signs": {
+      "reduced_movement": [
+        {
+          "words": [
+            "move",
+            "not_moving"
+          ],
+          "window": 4
+        },
+        {
+          "words": [
+            "baby",
+            "quiet"
+          ],
+          "window": 3
+        }
+      ],
+      "swelling": [
+        {
+          "words": [
+            "swell",
+            "face_hands"
+          ],
+          "window": 4
+        }
+      ],
+      "severe_headache": [
+        {
+          "words": [
+            "head",
+            "head_pain",
+            "strong"
+          ],
+          "window": 5
+        },
+        {
+          "words": [
+            "head",
+            "head_pain",
+            "weak"
+          ],
+          "window": 3
+        },
+        {
+          "words": [
+            "head",
+            "persist"
+          ],
+          "window": 5
+        },
+        {
+          "words": [
+            "blur",
+            "see"
+          ],
+          "window": 4
+        },
+        {
+          "words": [
+            "cant",
+            "see_well"
+          ],
+          "window": 3
+        }
+      ],
+      "bleeding": [
+        {
+          "words": [
+            "blood",
+            "blood_place"
+          ],
+          "window": 4
+        },
+        {
+          "words": [
+            "blood",
+            "blood_flow"
+          ],
+          "window": 3
+        }
+      ],
+      "breaking_water": [
+        {
+          "words": [
+            "water",
+            "broke"
+          ],
+          "window": 3
+        }
+      ],
+      "abdominal_pain": [
+        {
+          "words": [
+            "belly",
+            "belly_pain",
+            "strong"
+          ],
+          "window": 5
+        },
+        {
+          "words": [
+            "belly",
+            "belly_pain",
+            "weak"
+          ],
+          "window": 4
+        },
+        {
+          "words": [
+            "belly",
+            "belly_pain",
+            "persist"
+          ],
+          "window": 5
+        }
+      ],
+      "convulsions": [
+        {
+          "words": [
+            "shake",
+            "collapse"
+          ],
+          "window": 4
+        },
+        {
+          "words": [
+            "seizure"
+          ],
+          "window": 1
+        }
+      ],
+      "fever": [
+        {
+          "words": [
+            "body",
+            "hot"
+          ],
+          "window": 3
+        },
+        {
+          "words": [
+            "temp",
+            "temp_high"
+          ],
+          "window": 3
+        }
+      ],
+      "severe_vomiting": [
+        {
+          "words": [
+            "vomit",
+            "every"
+          ],
+          "window": 2
+        },
+        {
+          "words": [
+            "not_able",
+            "keep",
+            "down"
+          ],
+          "window": 5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "metadata": {
+    "description": "33 passages. Patient-facing antenatal care passages copied verbatim from the source documents. Line breaks inside a passage separate lines that sit apart on the printed page (lists, tables, pictorial labels); every line is copied exactly as printed, including original spelling.",
+    "page_field": "Printed page number as it appears on the page. pdf_page is the matching page index in the source PDF, counted from 1.",
+    "priority_rule": "Kenya Ministry of Health guidance takes priority. WHO 2016 passages are included only where they add information that the Kenyan documents do not give.",
+    "exclusions": "Clinician-only content (inpatient feeding, drug regimens and doses, termination) and superseded guidance are not included; see the excluded-guidance table in anc_agent.ipynb, section 3.",
+    "verification": "Run scripts/verify_kb.py to check that each passage appears on its cited page.",
+    "sources": {
+      "kenya_obstetric_2022": {
+        "title": "National Guidelines on Quality Obstetrics and Perinatal Care",
+        "publisher": "Kenya Ministry of Health",
+        "year": 2022,
+        "file": "sources/kenya_moh_obstetric_perinatal_guidelines_2022.pdf",
+        "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+        "printed_to_pdf_offset": 0
+      },
+      "kenya_mch_handbook_2020": {
+        "title": "Mother & Child Health Handbook (MOH 216), revised edition 2020",
+        "publisher": "Kenya Ministry of Health",
+        "year": 2020,
+        "file": "sources/kenya_mch_handbook_2020.pdf",
+        "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf",
+        "printed_to_pdf_offset": 2
+      },
+      "who_anc_2016": {
+        "title": "WHO recommendations on antenatal care for a positive pregnancy experience",
+        "publisher": "World Health Organization",
+        "year": 2016,
+        "file": "sources/who_anc_2016.pdf",
+        "url": "https://iris.who.int/handle/10665/250796",
+        "printed_to_pdf_offset": 18,
+        "roman_to_pdf_offset": 2
+      },
+      "sha_benefit_tariffs": {
+        "title": "Benefit Tariffs",
+        "publisher": "Social Health Authority (Kenya)",
+        "year": 2026,
+        "file": "sources/sha_benefit_tariffs_page_snapshot_2026-12-14.html",
+        "url": "https://sha.go.ke/benefit-tariffs",
+        "accessed": "2026-12-14"
+      }
+    }
+  },
+  "passages": [
+    {
+      "id": "nausea-01",
+      "topic": "nausea",
+      "text": "Nausea and vomiting during pregnancy are extremely common, affecting up to 80 % of pregnant women.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "45",
+      "pdf_page": 45,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "nausea-02",
+      "topic": "nausea",
+      "text": "The onset of symptoms is usually early in the first trimester at around 4-6 weeks gestation and peaks at 9 weeks gestation. Vomiting abates in 90 % of cases by 20 weeks. It may persist beyond 20 weeks in 13% of cases.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "45",
+      "pdf_page": 45,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "nausea-03",
+      "topic": "nausea",
+      "text": "HG is typically characterized by: severe nausea and vomiting that causes dehydration and imbalance of fluid and electrolyte; disruption of nutritional intake and metabolism; physical and psychological debilitation; loss of ≥5% pre-pregnancy weight; and often necessitates hospital admission.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "46",
+      "pdf_page": 46,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "nausea-04",
+      "topic": "nausea",
+      "text": "Treatment in the early stages of nausea and vomiting of pregnancy may help prevent hospitalization and other serious complications, because it can become more difficult to control symptoms if left untreated.\nLifestyle and dietary changes may resolve mild cases of nausea and vomiting of pregnancy, and safe and effective treatments are available for more severe cases.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "46",
+      "pdf_page": 46,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "nausea-05",
+      "topic": "nausea",
+      "text": "A non-pharmacologic option to treat nausea and vomiting of pregnancy is ginger, which has been shown to reduce nausea (level B).",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "46",
+      "pdf_page": 46,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "nausea-06",
+      "topic": "nausea",
+      "text": "small and frequent dry meals are usually tolerable.\nDrinking a small amount of fluid regularly is important to maintain hydration.\nEating before getting out of bed and at times when nausea is less severe may reduce severity of nausea and vomiting.\nTry sipping on herbal teas containing ginger, lemon or peppermint.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "48",
+      "pdf_page": 48,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+      "note": "Excerpt from the nutrition advice list; the list's first item (nil by mouth) and its ginger dose are excluded as inpatient or dosing content."
+    },
+    {
+      "id": "nausea-07",
+      "topic": "nausea",
+      "text": "If you feel like vomiting when you brush your teeth, try brushing about one hour after your last meal.",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "13",
+      "pdf_page": 15,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf"
+    },
+    {
+      "id": "nausea-08",
+      "topic": "nausea",
+      "text": "D.1: Ginger, chamomile, vitamin B6 and/or acupuncture are recommended for the relief of nausea in early pregnancy, based on a woman’s preferences and available options.",
+      "source": "who_anc_2016",
+      "year": 2016,
+      "page": "xv",
+      "pdf_page": 17,
+      "url": "https://iris.who.int/handle/10665/250796",
+      "note": "WHO fills a gap: Kenyan guidance names ginger only as a non-drug option."
+    },
+    {
+      "id": "nausea-09",
+      "topic": "nausea",
+      "text": "Women should be informed that symptoms of nausea and vomiting usually resolve in the second half of pregnancy.",
+      "source": "who_anc_2016",
+      "year": 2016,
+      "page": "74",
+      "pdf_page": 92,
+      "url": "https://iris.who.int/handle/10665/250796"
+    },
+    {
+      "id": "schedule-01",
+      "topic": "visit_schedule",
+      "text": "Antenatal care models with a minimum of eight contacts are recommended to reduce perinatal mortality and improve women’s experience of care. There are five contacts in the third trimester, one contact in the first trimester, and two contacts in the second trimester. The new model recommends pregnant women to have their first contact during the first 12 weeks’ gestation, with following contacts taking place at 20, 26, 30, 34, 36, 38 and 40 weeks of gestation.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "76",
+      "pdf_page": 76,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "schedule-02",
+      "topic": "visit_schedule",
+      "text": "RETURN AT 41 WEEKS IF LABOUR HAS NOT COMMENCED",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "77",
+      "pdf_page": 77,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "schedule-03",
+      "topic": "visit_schedule",
+      "text": "Go for ANC visit as soon as possible and attend 8 times during the pregnancy",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "13",
+      "pdf_page": 15,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf"
+    },
+    {
+      "id": "schedule-04",
+      "topic": "visit_schedule",
+      "text": "Attend all your Antenatal clinic visits as advised by the health care provider",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "4",
+      "pdf_page": 6,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf"
+    },
+    {
+      "id": "schedule-05",
+      "topic": "visit_schedule",
+      "text": "Contact 1 Up to 12\nweeks\nHistory and clinical examination\nEducation on danger signs, nutrition, breastfeeding, hygiene and common symptoms encountered during pregnancy\nBP measurement and weight measurement during each contact",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "76",
+      "pdf_page": 76,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+      "note": "Rows taken from Table 15 (what happens at the first contact)."
+    },
+    {
+      "id": "schedule-06",
+      "topic": "visit_schedule",
+      "text": "Contact 2 20 weeks\nEarly obstetric ultrasound at 18-20 weeks",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "76",
+      "pdf_page": 76,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+      "note": "Row taken from Table 15."
+    },
+    {
+      "id": "schedule-07",
+      "topic": "visit_schedule",
+      "text": "Contact 5 34 weeks\nBirth preparedness advice",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "77",
+      "pdf_page": 77,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+      "note": "Row taken from Table 15 (continued)."
+    },
+    {
+      "id": "schedule-08",
+      "topic": "visit_schedule",
+      "text": "IPTp: Intermittent preventive treatment with Sulfadoxine pyrimethamine (IPTp-SP) is recommended for all pregnant women living in the malaria endemic areas.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "82",
+      "pdf_page": 82,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+      "note": "First sentence only; the dosing schedule that follows is excluded."
+    },
+    {
+      "id": "schedule-09",
+      "topic": "visit_schedule",
+      "text": "The GDG stresses that the four-visit focused ANC (FANC) model does not offer women adequate contact with health-care practitioners and is no longer recommended.",
+      "source": "who_anc_2016",
+      "year": 2016,
+      "page": "101",
+      "pdf_page": 119,
+      "url": "https://iris.who.int/handle/10665/250796",
+      "note": "WHO fills a gap: explains why the older four-visit schedule some women have heard of is no longer used."
+    },
+    {
+      "id": "nutrition-01",
+      "topic": "nutrition",
+      "text": "Eat one extra meal every day during pregnancy\nEat at least 5 of the 10 food groups everyday\nDrink plenty of water at least 8 glasses per day(2litres)",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "13",
+      "pdf_page": 15,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf"
+    },
+    {
+      "id": "nutrition-02",
+      "topic": "nutrition",
+      "text": "Take iron and folic acid suppliments (IFAS) everyday throughout pregnancy\nAvoid heavy work, rest more\nSleep under an long lasting insecticidal net (LLIN)\nDo regular non-strenuous exercises",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "13",
+      "pdf_page": 15,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf"
+    },
+    {
+      "id": "nutrition-03",
+      "topic": "nutrition",
+      "text": "HEALTHY EATING DURING PREGNANCY AND BREASTFEEDING:\nVariety is key\nEat at least 5 of the 10 food groups each day.\nEat a variety of foods within each food group and across all the food groups.\nConsume plenty of safe water throughout the day.\nTake one extra meal per day\nTake lots of nutritious fluids (Porridge, soup, fresh fruit juice).",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "18",
+      "pdf_page": 20,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf"
+    },
+    {
+      "id": "nutrition-04",
+      "topic": "nutrition",
+      "text": "NB: Advise mother to take one tablet per day during pregnancy and to continue after child birth until all the tablets are finished",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "10",
+      "pdf_page": 12,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf",
+      "note": "Refers to the combined iron and folic acid tablet given at ANC contacts."
+    },
+    {
+      "id": "nutrition-05",
+      "topic": "nutrition",
+      "text": "Counselling about healthy eating and keeping physically active during pregnancy is recommended for pregnant women to stay healthy and to prevent excessive weight gain during pregnancy.\nNB: Health care providers should counsel the clients on the benefits of iron and folic acid during pregnancy to help enhance adherence.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "73",
+      "pdf_page": 73,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184"
+    },
+    {
+      "id": "nutrition-06",
+      "topic": "nutrition",
+      "text": "A healthy diet contains adequate energy, protein, vitamins and minerals, obtained through the consumption of a variety of foods, including green and orange vegetables, meat, fish, beans, nuts, whole grains and fruit.",
+      "source": "who_anc_2016",
+      "year": 2016,
+      "page": "xi",
+      "pdf_page": 13,
+      "url": "https://iris.who.int/handle/10665/250796",
+      "note": "WHO fills a gap: examples of a healthy diet (Table 1, footnote a)."
+    },
+    {
+      "id": "nutrition-07",
+      "topic": "nutrition",
+      "text": "Folic acid should be commenced as early as possible (ideally before conception) to prevent neural tube defects.",
+      "source": "who_anc_2016",
+      "year": 2016,
+      "page": "xi",
+      "pdf_page": 13,
+      "url": "https://iris.who.int/handle/10665/250796",
+      "note": "WHO fills a gap: when to start folic acid (Table 1, footnote c)."
+    },
+    {
+      "id": "nutrition-08",
+      "topic": "nutrition",
+      "text": "For pregnant women with high daily caffeine intake (more than 300 mg per day),\nlowering daily caffeine intake during pregnancy is recommended to reduce the risk of pregnancy loss and low-birth-weight neonates.\nThis includes any product, beverage or food containing caffeine (i.e. brewed coffee, tea, cola-type soft drinks, caffeinated energy drinks, chocolate, caffeine tablets).",
+      "source": "who_anc_2016",
+      "year": 2016,
+      "page": "xii",
+      "pdf_page": 14,
+      "url": "https://iris.who.int/handle/10665/250796",
+      "note": "WHO fills a gap: Kenyan documents do not cover caffeine. Recommendation A.10 and its footnote k; the footnote marker is left out."
+    },
+    {
+      "id": "danger-01",
+      "topic": "danger_signs",
+      "text": "DANGER SIGNS DURING PREGNANCY\nVaginal Bleeding\nSevere abdominal pain\nReduced or no movement of the unborn baby\nConvulsions / fits\nFever\nPale\nSevere headache\nBreaking water\nSwelling of face and hands\nNB: Be prepared always to seek skilled care at the health facility in case of any of the above signs.",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "14",
+      "pdf_page": 16,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf",
+      "note": "Pictorial page; the labels are listed in the order the page shows them."
+    },
+    {
+      "id": "danger-02",
+      "topic": "danger_signs",
+      "text": "NB: Throughout pregnancy, childbirth and there after, be alert for danger signs in the mother and baby. If present seek medical help immediately.",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "4",
+      "pdf_page": 6,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf"
+    },
+    {
+      "id": "danger-03",
+      "topic": "danger_signs",
+      "text": "DANGER SIGNS FOR MOTHER AFTER CHILD BIRTH\nHeavy bleeding\nFever\nSevere Headache\nFoul smelling\nVaginal discharge\nFits/ Convulsions\nIn case of any of these danger signs, immediately visit a health facility",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "19",
+      "pdf_page": 21,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf",
+      "note": "Pictorial page; mother's signs only (the baby's signs on the same page are left out)."
+    },
+    {
+      "id": "cost-01",
+      "topic": "cost",
+      "text": "Antenatal Care (ANC) and Postnatal Care (PNC) services will be covered under outpatient at the primary healthcare Levels 2, 3 and select Level 4 primary healthcare referral facilities as empaneled and contracted by the Authority to offer primary healthcare services. Management of complications for the mother and the newborn will be covered within the other benefit packages as needed.",
+      "source": "sha_benefit_tariffs",
+      "year": 2026,
+      "page": null,
+      "pdf_page": null,
+      "url": "https://sha.go.ke/benefit-tariffs",
+      "accessed": "2026-12-14",
+      "note": "Cover applies to women registered with SHA, at contracted facilities. Do not describe antenatal care as free; advise registering with SHA and asking the facility about any charges."
+    },
+    {
+      "id": "danger-04",
+      "topic": "danger_signs",
+      "text": "Some degree of edema is normal in pregnancy. However, gradual or sudden swelling of the face, hands and legs is strongly suggestive of pre-eclampsia.",
+      "source": "kenya_obstetric_2022",
+      "year": 2022,
+      "page": "142",
+      "pdf_page": 142,
+      "url": "https://repository.familyhealth.go.ke/xmlui/handle/123456789/184",
+      "note": "Added 15 Dec 2026. Clinician section on pre-eclampsia; the sentence is plain enough for a woman to read. The agent must not tell a woman she has pre-eclampsia."
+    },
+    {
+      "id": "danger-05",
+      "topic": "danger_signs",
+      "text": "Maternal perception of reduced fetal movements is associated with poor perinatal outcomes, including fetal death",
+      "source": "who_anc_2016",
+      "year": 2016,
+      "page": "53",
+      "pdf_page": 71,
+      "url": "https://iris.who.int/handle/10665/250796",
+      "note": "Added 15 Dec 2026. WHO fills a gap: the Kenyan documents list reduced movement as a danger sign but give no reason. Background sentence only: the daily kick-count recommendation (B.2.1) is context-specific (research settings) and is not included. The reference number (106) after 'death' is left out."
+    },
+    {
+      "id": "prep-01",
+      "topic": "birth_preparedness",
+      "text": "Ensure you and your wife/partner have a birth plan\nEnsure transport to the health facility is available (Birth preparedness; money, birth companion, emergency kit)",
+      "source": "kenya_mch_handbook_2020",
+      "year": 2020,
+      "page": "3",
+      "pdf_page": 5,
+      "url": "https://www.kenyapaediatric.org/ecd/wp-content/uploads/2021/04/Mother-Child-Health-Handbook-MOH-NEW-LAYOUT-10th-Sep-2020.pdf",
+      "note": "Added 15 Dec 2026. Two bullets from 'Father's Support for Mother & Child Health' (one under 'During pregnancy', one under 'During childbirth'), addressed to the partner."
+    }
+  ]
+}

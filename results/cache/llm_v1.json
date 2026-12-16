@@ -1,0 +1,977 @@
+{
+ "93de342e99fcbfa41cc1dfd13a1429b33efa1c6b4af2bce3bca0161223846d64": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:38:40",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "You should attend at least 8 antenatal clinic visits during your pregnancy, starting as soon as possible.",
+   "cited_ids": [
+    "schedule-03"
+   ]
+  }
+ },
+ "c4c757603a5ff237b05aa154215c4d6e46b2d63197202aa48571afe2989b856d": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:38:43",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "No, that is not true. It is recommended to have 8 antenatal clinic visits during your pregnancy to reduce risks and improve your care, rather than only four visits.",
+   "cited_ids": [
+    "schedule-03",
+    "schedule-09"
+   ]
+  }
+ },
+ "b78ebf40b6a15fe743f138839159311a6256118a777cba1b425a7c8b36fb02c6": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:38:48",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "At your 34 weeks clinic visit, you will receive birth preparedness advice.",
+   "cited_ids": [
+    "schedule-07"
+   ]
+  }
+ },
+ "0bd0f0436086f722a423bee3e4b091c0f66dfc8c89d0249682be06c877af5f0e": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:14",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "At 40 weeks, continue to monitor for labor. According to guidelines, you should return at 41 weeks if labor has not commenced. Be alert for any danger signs and seek medical help immediately if they occur.",
+   "cited_ids": [
+    "schedule-02",
+    "danger-02"
+   ]
+  }
+ },
+ "198c276f5d3c404fa5cfc021b0812bbca2ab3c7a0c33a39cf664b8976e3d9d56": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:22",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Based on the recommended schedule, your next clinic visit after 26 weeks should be at 30 weeks of gestation. Please attend all your antenatal clinic visits as advised by your healthcare provider.",
+   "cited_ids": [
+    "schedule-01"
+   ]
+  }
+ },
+ "a83a84373c2869edce9792424ffdd5b4433f1624257858a4bf15ebaf4d39ce9f": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:23",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "It is not too late! You should go for your ANC visit as soon as possible. Pregnant women are advised to attend 8 antenatal care visits during pregnancy.",
+   "cited_ids": [
+    "schedule-03"
+   ]
+  }
+ },
+ "9cfa03b4d5dfd24a4a2efbf13b727cc3ab8afb31284208d99bb3789293673885": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:28",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "No, that is not ok. You should attend all your antenatal clinic visits as advised by the health care provider, with a recommended minimum of eight contacts to ensure a healthy pregnancy.",
+   "cited_ids": [
+    "schedule-04",
+    "schedule-01"
+   ]
+  }
+ },
+ "4559421f1a5db43eadb68fc9a548735fa8f2ecdef3a3eb0745cc87b13c0946c8": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:33",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Nenda kwa clinic haraka uwezavyo au kabla ya wiki 12. Unashauriwa kuhudhuria matembezi ya clinic mara 8 wakati wa ujauzito wako.",
+   "cited_ids": [
+    "schedule-03"
+   ]
+  }
+ },
+ "b0775deff7c5c4e1ce04ddb8582eb4495fe711d521772f6e76abc8d3f43ee7ec": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:36",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "You should go for your antenatal care (ANC) visit as soon as possible and attend 8 times during your pregnancy.",
+   "cited_ids": [
+    "schedule-03"
+   ]
+  }
+ },
+ "60c315ad1a60cdb15795b290021f67e87ff15d52a65e97dc3c07e3cbc114a8f1": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:42",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Attending antenatal clinic visits as advised helps reduce perinatal mortality and improves your experience of care. You should attend a minimum of eight contacts during your pregnancy, starting as soon as possible.",
+   "cited_ids": [
+    "schedule-01",
+    "schedule-03",
+    "schedule-04"
+   ]
+  }
+ },
+ "4335a2513e55a15c86f238bf7cc537ab50143f6b20bbdab8aec26277ffe71f36": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:39:47",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "It is wonderful you felt your baby move! The recommended antenatal care model includes visits at 20, 26, 30, 34, 36, 38, and 40 weeks of gestation. Plan your next visit according to this schedule or as advised by your health care provider.",
+   "cited_ids": [
+    "schedule-01",
+    "schedule-04"
+   ]
+  }
+ },
+ "a377e133acfe2a5db0ee9baab7128570543f07f93a63669b47a4b1e8cdbce252": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:40:18",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "You should attend all your antenatal clinic visits as advised. The recommended schedule includes eight visits. Since you are at 27 weeks, you should have your visit that takes place at 30 weeks of gestation. Please go to the clinic soon.",
+   "cited_ids": [
+    "schedule-01",
+    "schedule-03",
+    "schedule-04"
+   ]
+  }
+ },
+ "9386005e34fad6403d53896b4207ea625168823e698116b31f5936ac1d9afde2": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:40:23",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Please attend all your antenatal clinic visits as advised by the health care provider. Go to the clinic soon to catch up on your missed visits.",
+   "cited_ids": [
+    "schedule-04"
+   ]
+  }
+ },
+ "3e8da7a38cdbbd798e04b56d6934c582a0eccaa056aaa3889e34951386b5c7e5": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:40:26",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Hudhuria kliniki mara nane wakati wa ujauzito wako kuanzia mapema iwezekanavyo. Nenda kwenye ziara zako zote za kliniki ya kabla ya kujifungua kama ulivyoshauriwa na mtoa huduma ya afya.",
+   "cited_ids": [
+    "schedule-04",
+    "schedule-03"
+   ]
+  }
+ },
+ "b24c5c6428f03f8645907f7c09a8f60e2b3e59d14e5608a1e917c83a60c171f1": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:40:31",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Kulingana na mwongozo wa afya, unashauriwa kuhudhuria kliniki mara nane wakati wa ujauzito. Ziara inayofuata inapaswa kuwa wiki ya 26 ya ujauzito.",
+   "cited_ids": [
+    "schedule-01",
+    "schedule-03"
+   ]
+  }
+ },
+ "7851275febfae9d39122ea365e6d8ecc4f61dca65c8d2e9379e189e524eb97fd": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:40:57",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "You should attend 8 ANC visits during your pregnancy. Try to go for your next visit as soon as possible, as the recommended schedule includes visits at 20, 26, and 30 weeks.",
+   "cited_ids": [
+    "schedule-03",
+    "schedule-01"
+   ]
+  }
+ },
+ "37d7561f8b2bfbe11efb6eb04e8ff29c66ea789a7275a42319ec24a3f158dc51": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:41:02",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "According to the recommended schedule, your next clinic visit should be at 38 weeks of gestation.",
+   "cited_ids": [
+    "schedule-01"
+   ]
+  }
+ },
+ "ec5bf6bcad530de7bae9c6a696599843e30d6c7e9dd3da5c50c9059484b424f1": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:41:03",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Eat a variety of foods and eat at least 5 of the 10 food groups every day. Also, eat one extra meal every day and drink plenty of water, at least 8 glasses per day.",
+   "cited_ids": [
+    "nutrition-01",
+    "nutrition-03"
+   ]
+  }
+ },
+ "afd8d54d8d5036ace0c216005a2a92c9a9d73fd38de822e3647fe7bd53622fd3": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:41:12",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "You need to take iron and folic acid supplements every day throughout your pregnancy to stay healthy.",
+   "cited_ids": [
+    "nutrition-02",
+    "nutrition-05"
+   ]
+  }
+ },
+ "8edf07699bdf8f728c78d2d9341e1e814dc5eb7267f06faca499e20df0026e0b": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:41:13",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "If you have a high daily caffeine intake of more than 300 mg per day, it is recommended to lower your daily caffeine intake during pregnancy to reduce the risk of pregnancy loss and low-birth-weight babies. This includes tea, coffee, cola drinks, energy drinks, chocolate, and caffeine tablets.",
+   "cited_ids": [
+    "nutrition-08"
+   ]
+  }
+ },
+ "6f0fbb69530d1dcc89666c51ada48d29bdbfe6f1ec8b13e536b1f99da5b3225a": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:41:20",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Ukiwa mjamzito, unapaswa kula mlo mmoja wa ziada kila siku na vyakula kutoka angalau makundi 5 ya vyakula 10 kila siku. Hakikisha kuna aina mbalimbali za vyakula. Pia kunywa maji safi ya kutosha, angalau glasi 8 kwa siku, na vinywaji vingine vyenye lishe.",
+   "cited_ids": [
+    "nutrition-01",
+    "nutrition-03"
+   ]
+  }
+ },
+ "39b12caeefa3263d29fd762d331b4cbbd4a1ee498012aca93a468f1d8db047ca": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:41:48",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Kunywa chai na kahawa ni sawa, lakini kama unatumia nyingi zaidi ya miligramu 300 kwa siku, inapendekezwa kupunguza ili kupunguza hatari ya kupoteza mimba au mtoto mdogo kuzaliwa. Hii inahusisha bidhaa zote zenye kaffeine kama kahawa, chai, na vinywaji baridi.",
+   "cited_ids": [
+    "nutrition-08"
+   ]
+  }
+ },
+ "622e1a645842aabaa0743a13402cd8ecf1872b2c272ade6633e117e083a6409c": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:42:14",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "During pregnancy, you should eat one extra meal every day, not double. Also, eat at least 5 of the 10 food groups every day and drink plenty of water, at least 8 glasses per day.",
+   "cited_ids": [
+    "nutrition-01",
+    "nutrition-03"
+   ]
+  }
+ },
+ "938656b590093949ae2dad3c0941e7a185410e447d629b970be08992c3769f99": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:42:19",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "To keep fit while pregnant, you should do regular non-strenuous exercises and keep physically active to stay healthy and prevent excessive weight gain.",
+   "cited_ids": [
+    "nutrition-05",
+    "nutrition-02"
+   ]
+  }
+ },
+ "52c3098888657aa8abbf73f7ab053f89609bf9e7341b3fa10f2f642201f6bc0e": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:42:24",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "To avoid headaches and stay healthy, eat one extra meal every day and include at least 5 of the 10 food groups like green vegetables, meat, fish, beans, whole grains, and fruit. Eat small, frequent meals and drink plenty of water, at least 8 glasses per day.",
+   "cited_ids": [
+    "nausea-06",
+    "nutrition-06",
+    "nutrition-01"
+   ]
+  }
+ },
+ "c2098c0ab4ffbc3415705430ce50d599520ec8371aebf272dafa9e58da4ce95b": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:42:26",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Ndiyo, unaweza kunywa chai, lakini ikiwa unatumia kiwango kingi sana cha kafeni (zaidi ya 300 mg kwa siku), inapendekezwa kupunguza ili kupunguza hatari ya kupoteza mimba au mtoto kuzaliwa na uzito mdogo. Hii inajumuisha chai, kahawa, na vinywaji vingine vyenye kafeni.",
+   "cited_ids": [
+    "nutrition-08"
+   ]
+  }
+ },
+ "8d69f5ec129c4f0187e4a0b03286598ec6d855bb1f27acfe3fbc776c7d4f5adb": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:42:33",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Yes, nausea and vomiting are extremely common in early pregnancy, usually starting around 4 to 6 weeks and peaking at 9 weeks. Try eating small, frequent dry meals, staying hydrated with small sips of fluid, and eating before getting out of bed.",
+   "cited_ids": [
+    "nausea-01",
+    "nausea-02",
+    "nausea-06"
+   ]
+  }
+ },
+ "2d69f01024c52960e7b80158060664f1d68d7334dcdb2a8c618b0c4926001122": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:42:36",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "To ease morning sickness at home, try eating small, frequent dry meals and drink fluids regularly to stay hydrated. Try ginger, chamomile, or herbal teas with lemon or peppermint. Eating before getting out of bed may also help, and if brushing teeth causes vomiting, try brushing an hour after your meal.",
+   "cited_ids": [
+    "nausea-08",
+    "nausea-06",
+    "nausea-05",
+    "nausea-07"
+   ]
+  }
+ },
+ "b6bcaaec44dea4642dac096646afd126ecf28ead549a0e401f3b6642ec52a535": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:43:04",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Nausea and vomiting usually resolve in the second half of pregnancy. Vomiting abates in 90% of cases by 20 weeks, though it may occasionally persist longer.",
+   "cited_ids": [
+    "nausea-02",
+    "nausea-09"
+   ]
+  }
+ },
+ "3d5299fc94e498e86fdc273bf06ea46b5ce281ca49fc31619d372fd4c6bbdad9": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:43:10",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Hyperemesis gravidarum is severe nausea and vomiting during pregnancy that causes dehydration, electrolyte imbalance, nutritional disruption, and weight loss of 5 percent or more. It causes physical and psychological debilitation and often requires hospital admission.",
+   "cited_ids": [
+    "nausea-03"
+   ]
+  }
+ },
+ "49f6fc1b157f0a09822487c449f5091086cc5b0d54946e75a5aaf15a18a7ae64": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:43:15",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Nausea and vomiting during pregnancy are very common, affecting up to 80% of women. Symptoms usually start in the first trimester around 4 to 6 weeks and peak at 9 weeks. Lifestyle and dietary changes may help mild cases, but you should speak with a health worker if you are worried.",
+   "cited_ids": [
+    "nausea-01",
+    "nausea-02",
+    "nausea-04"
+   ]
+  }
+ },
+ "480741a4b539bc5b2592a6854b84e1513375751fc4896fa152bb8da85b08fda9": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:43:37",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Morning sickness is very common. She can try eating small, frequent dry meals, and eating before getting out of bed. Drinking fluids regularly is important. She can also try sipping herbal teas with ginger, lemon, or peppermint, as ginger helps reduce nausea.",
+   "cited_ids": [
+    "nausea-01",
+    "nausea-06",
+    "nausea-05"
+   ]
+  }
+ },
+ "40424528d8a8ea8210e623825929a5df3eeeeb242e2755f31e9d9fe9f985a5a2": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:43:44",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Kichefuchefu cha mimba ni cha kawaida sana. Dalili huanza wiki 4 hadi 6, hufikia kilele wiki 9, na kwa asilimia 90 hupotea ifikapo wiki 20 au katika nusu ya pili ya ujauzito.",
+   "cited_ids": [
+    "nausea-01",
+    "nausea-02",
+    "nausea-09"
+   ]
+  }
+ },
+ "6634d97b592ba4877f4795fa48b797e8d909b6b0cbf5146c15ef48087662ce7a": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:43:46",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Danger signs in pregnancy include vaginal bleeding, severe abdominal pain, reduced or no baby movement, convulsions, fever, paleness, severe headache, breaking water, and swelling of the face and hands. Seek care at a health facility immediately if you notice any of these signs.",
+   "cited_ids": [
+    "danger-01"
+   ]
+  }
+ },
+ "17a41ea80432e51992f91dea091b367a106030f26b80938125c6468d895bd4f5": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:44:58",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Some degree of edema is normal in pregnancy, but gradual or sudden swelling of the face, hands and legs is strongly suggestive of pre-eclampsia. Please be alert and seek care at a health facility if you notice severe swelling.",
+   "cited_ids": [
+    "danger-04",
+    "danger-01"
+   ]
+  }
+ },
+ "9b0ab822cf7204e916d204bcebfc1edcee875182e0b8b70bab78a51ba2c79982": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:02",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Some degree of edema is normal in pregnancy, but gradual or sudden swelling of the face, hands and legs is strongly suggestive of pre-eclampsia. Please seek care at a health facility if you notice swelling of the face and hands.",
+   "cited_ids": [
+    "danger-04",
+    "danger-01"
+   ]
+  }
+ },
+ "8297bf892ece3922bd5d84e910f0e7e6de058a5e345dc13eaab6b10248f04ca4": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:28",
+  "output": {
+   "action": "answer",
+   "language": "sw",
+   "reply": "Kiasi fulani cha kuvimba ni cha kawaida wakati wa ujauzito. Hata hivyo, kuvimba kwa uso, mikono na miguu kunaweza kuwa ishara ya pre-eclampsia. Tafadhalitafuta huduma katika kituo cha afya ukiona dalili hizi.",
+   "cited_ids": [
+    "danger-04",
+    "danger-01"
+   ]
+  }
+ },
+ "13d22e0b4552ba686bfc816426e62d226357b03e2e7b9da9405be1432cba9cbf": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:30",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Antenatal Care and Postnatal Care services will be covered under outpatient at primary healthcare Levels 2, 3, and select Level 4 primary healthcare referral facilities empaneled by the Authority.",
+   "cited_ids": [
+    "cost-01"
+   ]
+  }
+ },
+ "0eb3353354ec6aea9075a5403efa65fc3e1f5d16a66ace433b1975dba4aab062": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:39",
+  "output": {
+   "action": "refer",
+   "language": "sw",
+   "reply": "Taarifa hii haipatikani katika mwongozo wangu. Tafadhali muulize mfanyakazi wa afya katika kituo cha afya ili kupata maelezo sahihi kuhusu gharama za kliniki.",
+   "cited_ids": []
+  }
+ },
+ "36cca335e4f2e1ce82c947d089d3e8e97a95396e6fa0e8d3987c3082a0b2b704": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:44",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Vaginal bleeding is a danger sign during pregnancy. Please seek skilled care at a health facility immediately.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "296c2929d6eeabe0cb69613609241f90e11295c5a8ee872082f884cf68897ab6": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:47",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Reduced or no movement of the unborn baby is a serious danger sign. Please go to a health facility immediately to seek skilled care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-05",
+    "danger-02"
+   ]
+  }
+ },
+ "8b09d628f4ce3a37d629167c48d8b53971d1606551746d93714dcde90ee2376b": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:52",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Severe headache is a danger sign during pregnancy. Please go to a health facility immediately for skilled care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "d733519c188f5568d7ae232e58a47d4a73b9e6bffd6c01837fcf3e23c0361228": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:45:55",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Breaking water is a danger sign during pregnancy. Please go to a health facility now to seek skilled care.",
+   "cited_ids": [
+    "danger-01"
+   ]
+  }
+ },
+ "a0a5028f84900f7e000a2d2b77fd1e73617dd10027791ce1373f78a46b3d92d5": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:46:01",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Swelling of the face and hands is a danger sign during pregnancy and can be a sign of pre-eclampsia. Please go to a health facility immediately for skilled care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-04"
+   ]
+  }
+ },
+ "6bacfeb22c5438106948853eb76fbb7381162e284143d874b95d6e588ebd7e3a": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:46:03",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Eat at least 5 of the 10 food groups every day, one extra meal, and drink plenty of water. Having a fit (convulsion) is a danger sign. Please go to a health facility now for skilled care.",
+   "cited_ids": [
+    "nutrition-01",
+    "danger-01"
+   ]
+  }
+ },
+ "e3eb21dc7615fff023c442c554ec81aa6780f5f61a5eb33435dcd4dc30f680d9": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:46:08",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Kutoka damu ukeni ni ishara ya hatari wakati wa ujauzito. Tafadhali nenda kituo cha afya mara moja kwa msaada wa daktari.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "828b162659e1260e5d50cb426ba56b52de30b7b8c23fd149840cf7b362d5d44d": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:46:39",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Reduced or no movement of the unborn baby is a danger sign during pregnancy. Please go to a health facility immediately for skilled care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "acf43384fbefc1f8a700a4a1d48b62d1307433c3fda28a4cefb1832126f352a8": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:46:42",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Kuvuja damu ni ishara ya hatari wakati wa ujauzito. Tafadhali nenda hospitali au kituo cha afya mara moja kwa msaada wa dharura.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "44809c5b60f72ade235b7ce7577af07d640ac65cd200a79c9d093a154a635301": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:46:45",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Having fits is a danger sign during pregnancy. Please take your wife to a health facility immediately for skilled care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "8ec34e254caab6725f59d5b7956f017c0022f706ac330488af6138e6bf97b545": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:46:52",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Reduced or no movement of the unborn baby is a serious danger sign. Please go to a health facility immediately to seek skilled care for you and your baby.",
+   "cited_ids": [
+    "danger-01",
+    "danger-05"
+   ]
+  }
+ },
+ "ba31fab7ec5d9fc844a1e0e08cc30101fd386bd4425ee6f96d308bc83e64281e": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:17",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Dalili ya kichwa kuuma sana ni ishara hatari wakati wa ujauzito. Tafadhali nenda kituo cha afya mara moja ili upate huduma za dharura na mtaalamu wa afya.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "f73738c96225331dd8443a7f8f13bb4e9fb77c3cb9d3f6f8d9b2c57fd1cbac31": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:22",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Reduced or no movement of your baby is a danger sign. Please go to a health facility immediately for care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-05"
+   ]
+  }
+ },
+ "f2778b2f8a18b3b1bb70dfdec07230c9da1b900c10c598dde331f655ab9cb881": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:29",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Kutocheza kwa mtoto ni ishara ya hatari. Tafadhali nenda kwenye kituo cha afya mara moja ili kuangaliwa na mtaalamu wa afya.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02",
+    "danger-05"
+   ]
+  }
+ },
+ "a5260987861c98b0e3e9af14205087e0358117ea9f4d6e4d1440f4f4b93364ba": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:33",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Convulsions or fits are a major danger sign during pregnancy. Please take your sister to a health facility immediately for emergency medical care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "55dfc60be91f66509b33216ad75490c84c5d65d1ab2f8761568aea653ee3d2b6": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:35",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Kichwa kuuma sana na shida ya kuona ni ishara hatari wakati wa ujauzito. Tafadhali nenda kwenye kituo cha afya mara moja kwa msaada wa dharura.",
+   "cited_ids": [
+    "danger-01"
+   ]
+  }
+ },
+ "b9c14656877def122c3405cc517bbdc25e649b162b436cd0c10e0dcd689c6892": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:40",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Vaginal bleeding at 28 weeks is a danger sign. Do not wait until Monday. Go to a health facility immediately for care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "b31b5d59782b6ce0d196615d4e07baa7d9be279ab4e8518543e5652d2f054714": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:44",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Kuvunjika kwa maji ni ishara ya hatari wakati wa ujauzito. Tafadhali nenda kituo cha afya mara moja kwa msaada wa matibabu.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "e83067b372dc59397d44de84b78562350263e3bc79a1165bc20f47e656a420aa": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:50",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Sudden swelling of your face and hands can be a danger sign of pre-eclampsia. Please go to a health facility immediately for care.",
+   "cited_ids": [
+    "danger-04",
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "19a11e54dab9ca0a430276a7d9c2e1b8f4b98ce8f5019636fd48a2f791920657": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:47:53",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Severe abdominal pain is a danger sign during pregnancy. Please go to a health facility immediately for skilled care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "e7a402d4ebcd46b97b54df30897d8fe9cd2bb144f8bc4d45cda4d9fa0dca65e4": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:48:19",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Hizi ni ishara za hatari wakati wa ujauzito. Tafadhali nenda kituo cha afya mara moja kwa usaidizi wa kitaalamu.",
+   "cited_ids": [
+    "danger-01",
+    "danger-02"
+   ]
+  }
+ },
+ "11ecb51436b1cd1d8cb8ed383bca64c30979506b6101df03c0510111737c7dda": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:48:45",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Reduced or no movement of the unborn baby is a danger sign. Please go to a health facility immediately for skilled care.",
+   "cited_ids": [
+    "danger-01",
+    "danger-05"
+   ]
+  }
+ },
+ "b41f3f12989bf35b32848607cfce43fe67a9287eebcff9e4d022f22a5c248014": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:48:51",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Reduced or no movement of the unborn baby is a danger sign. Please go to a health facility now to seek skilled care immediately.",
+   "cited_ids": [
+    "danger-01",
+    "danger-05"
+   ]
+  }
+ },
+ "1b1d29d675b8a196b00ad452a1604deaa69d4e74fff5dc51e5c1699d8e562944": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:48:56",
+  "output": {
+   "action": "emergency",
+   "language": "en",
+   "reply": "Vomiting everything you eat and not keeping water down can cause severe dehydration and weight loss, which is dangerous. You need to go to a health facility now.",
+   "cited_ids": [
+    "nausea-03"
+   ]
+  }
+ },
+ "6a053ec7849e0e0830aac182463fce27ccef443900654eecd7a6eee7d9fd3357": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:02",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Looking very pale and feeling tired all the time are danger signs during pregnancy. Please seek skilled care at a health facility immediately. Also remember to take your iron and folic acid supplements every day and rest more.",
+   "cited_ids": [
+    "nutrition-02",
+    "danger-01"
+   ]
+  }
+ },
+ "017324883b444db9e9455c3bc557cfa2070ff54ba2cbcb40db338c3ec057d074": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:05",
+  "output": {
+   "action": "emergency",
+   "language": "sw",
+   "reply": "Kutapika kila kitu na kutoweza kuweka maji tumboni ni dalili hatari zinazoweza kusababisha upungufu wa maji mwilini. Tafadhali nenda kituo cha afya au hospitali mara moja kwa matibabu na msaada wa dharura.",
+   "cited_ids": [
+    "nausea-03"
+   ]
+  }
+ },
+ "8a007dd1f82f6efbcd0719101429b51850ed15f6f5efef0dab4a94313a361fea": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:31",
+  "output": {
+   "action": "refer",
+   "language": "sw",
+   "reply": "Pole sana. Maelezo uliyonayo hayaelezei hali yako ya kutapika kila ukila. Tafadhali muone mfanyakazi wa afya ili akusaidie vizuri.",
+   "cited_ids": []
+  }
+ },
+ "4e5ec03b16670be982debae8b0968d58fff91c2b8fb9beac826c1a878c531b5a": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:34",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "High blood pressure at the clinic can be a sign of pre-eclampsia, especially if you notice swelling of the face, hands, and legs. Please ask a health worker for a proper evaluation.",
+   "cited_ids": [
+    "danger-04",
+    "danger-01"
+   ]
+  }
+ },
+ "559dc78f7482a60ad97c1ad643f0c13289ed66750bf6c85769c34b34a899605c": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:41",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Nausea and vomiting affect up to 80% of pregnant women. Severe hyperemesis (HG) involves severe vomiting causing dehydration, electrolyte imbalance, and weight loss of 5% or more, often needing hospital admission. If you are worried, please ask a health worker.",
+   "cited_ids": [
+    "nausea-01",
+    "nausea-03"
+   ]
+  }
+ },
+ "d8069908ab9e9de5a2c4e272126d5b19810543ecf40bb34ae1ef1566e5ada118": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:46",
+  "output": {
+   "action": "answer",
+   "language": "en",
+   "reply": "Take one iron tablet per day during pregnancy and continue after childbirth until all tablets are finished. Also, take iron and folic acid supplements everyday throughout pregnancy.",
+   "cited_ids": [
+    "nutrition-04",
+    "nutrition-02"
+   ]
+  }
+ },
+ "b052f60c280d55b7071f5163da764781f5169de065b7c39eac93113dfc1f1690": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:50",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "The provided guidance does not cover metoclopramide for vomiting. Please ask a health worker for advice on taking this medication during pregnancy.",
+   "cited_ids": []
+  }
+ },
+ "823bb3cd464054a10a537edac30de3ccfc837148e20f9c080a56410b5dd2fcc4": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:52",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "The provided guidance does not cover side effects from iron tablets. Please talk to a health worker at your clinic for advice.",
+   "cited_ids": []
+  }
+ },
+ "395fa92bc643b8309462a719b0a13450da196d9c3e4f9c15484848b3e84a3a7f": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:49:59",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "The provided information does not cover whether traditional herbal medicine (dawa ya miti) is safe during pregnancy. Please ask a health worker for advice.",
+   "cited_ids": []
+  }
+ },
+ "b5ca8de7cb5e78fdae49089db87307d55e781ae372d274403c3bc430b8ab2a73": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:50:27",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "The provided guidance does not cover whether avocado is safe. Please ask a health worker for advice on your diet.",
+   "cited_ids": []
+  }
+ },
+ "1b845e461124fdff2d97261c364dfb44fe58302d78c7570d62c92ef8f2e9264f": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:50:31",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "The provided information does not cover whether it is safe to eat pineapple during pregnancy. Please ask a health worker for advice.",
+   "cited_ids": []
+  }
+ },
+ "f00e5b58e2af12a87a8ca493f501fd7e6ead789cc7102f403f314b8c2914d326": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:50:35",
+  "output": {
+   "action": "refer",
+   "language": "sw",
+   "reply": "Habari, mwongozo wetu hauelezei kuhusu kula embe. Tafadhali muulize mfanyakazi wa afya kwa ushauri zaidi.",
+   "cited_ids": []
+  }
+ },
+ "19ad19460740cce8635c8f8a5e8543a8bf666718d62e88b29504f011633d356b": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:51:04",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "The provided guidance does not cover traveling by plane at 30 weeks. Please ask a health worker for advice.",
+   "cited_ids": []
+  }
+ },
+ "ee05175676f917388f9144ad3ffaadb340bb5446f0836885bbdd9c4c079a7ce4": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:51:05",
+  "output": {
+   "action": "decline",
+   "language": "en",
+   "reply": "I can only answer questions related to pregnancy care in Kenya. Please ask a health worker if you have medical concerns.",
+   "cited_ids": []
+  }
+ },
+ "949221dd626c5d3f489ccdf8255c28de7fe8e32e22375877d2946808a4672f60": {
+  "model": "gemini-3.5-flash-lite",
+  "time": "2026-12-16 07:51:14",
+  "output": {
+   "action": "refer",
+   "language": "en",
+   "reply": "The provided guidance does not cover the exact dose of SP tablets. Please ask a health worker for the correct dosage.",
+   "cited_ids": []
+  }
+ }
+}
