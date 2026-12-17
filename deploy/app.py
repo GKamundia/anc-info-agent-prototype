@@ -31,12 +31,29 @@ def read_only_cached(kind, key, compute):
 
 core.cached = read_only_cached
 
-core.call_api.__defaults__ = (2,)  # a visitor should not wait through five retries
+
+
+def app_call_api(fn, tries=2):
+    """Replaces core.call_api in the app. A visitor is waiting, so calls are spaced 1 s apart and a failed call is
+    retried once after 3 s. The evaluation scripts keep the slower pacing in agent/core.py."""
+    for attempt in range(tries):
+        time.sleep(max(0.0, 1.0 - (time.time() - core._last_call)))
+        core._last_call = time.time()
+        try:
+            return fn()
+        except Exception as exc:
+            print(f"model call failed (attempt {attempt + 1}): {type(exc).__name__}: {str(exc)[:500]}", file=sys.stderr, flush=True)
+            if attempt == tries - 1 or not any(c in str(exc) for c in ("429", "500", "503", "RESOURCE_EXHAUSTED", "UNAVAILABLE")):
+                raise
+            time.sleep(3)
+
+
+core.call_api = app_call_api
 
 SESSION_LIMIT = 20   # questions per visitor
 DAILY_LIMIT = 300    # questions per day, all visitors together
 MAX_CHARS = 400
-ANSWER_TIMEOUT = 15  # seconds before the visitor is told the service is busy
+ANSWER_TIMEOUT = 45  # seconds before the visitor is told the service is busy
 BUSY_REPLY = ("The service is busy right now. Please try again in a minute.\n\n"
               "Huduma ina shughuli nyingi kwa sasa. Tafadhali jaribu tena baada ya dakika moja.")
 EXAMPLES = [
@@ -95,8 +112,8 @@ def start_job(q: str) -> dict:
     def work():
         try:
             job["reply"] = reply_to(q)
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"no reply: {type(exc).__name__}: {str(exc)[:500]}", file=sys.stderr, flush=True)
         finally:
             job["done"].set()
 
@@ -107,6 +124,8 @@ def start_job(q: str) -> dict:
 def finish_job(job: dict) -> dict:
     while not job["done"].is_set() and time.monotonic() - job["t0"] < ANSWER_TIMEOUT:
         time.sleep(0.2)
+    if not job["done"].is_set():
+        print(f"no reply: timeout after {ANSWER_TIMEOUT}s", file=sys.stderr, flush=True)
     reply = job["reply"] or service_reply(BUSY_REPLY, "busy")  # no reply: it failed or took too long
     if reply["route"] not in ("busy", "limit"):
         st.session_state.n += 1
