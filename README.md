@@ -1,3 +1,5 @@
+Live demo: https://anc-assistant-ke.streamlit.app (English and Kiswahili, prototype for information only)
+
 # ANC information agent (prototype)
 
 A text-message assistant that answers short antenatal care questions for pregnant women in Kenya, in English or Swahili. Every answer comes from 33 short passages copied word for word from Kenyan and WHO guidance. If a woman describes a danger sign, the agent tells her to go to a health facility and does not try to answer anything else. It does not diagnose, give doses or tell her to start or stop a medicine, or say that care is free. It repeats only the supplements the guidance names, such as iron and folic acid.
