@@ -6,6 +6,19 @@ A text-message assistant that answers short antenatal care questions for pregnan
 
 I built it as a case study and tested two versions on 79 questions I wrote. The notebook `anc_agent.ipynb` has the full story: what I built, how I tested it, what went wrong and what I would do next.
 
+## Live demo
+
+I put version 2 of the agent in a simple chat app, in English and Kiswahili: https://anc-assistant-ke.streamlit.app
+
+- A notice explains how the app works, and the user agrees to it before asking anything.
+- The app does not save questions. Phone numbers, ID numbers and email addresses are blocked before anything is sent to the model.
+- Danger signs get a fixed emergency reply, and the assistant is built not to give doses.
+- Answers from the guidance show the source passage behind them.
+- It runs on the free Gemini tier, so Google may keep and review questions.
+- I designed it around the Data Protection Act 2019 and the Digital Health Act 2023. This is not a claim of compliance.
+
+The app is in `deploy/` and its theme in `.streamlit/`. To run it locally, put `GEMINI_API_KEY` in `.env`, then run `pip install -r requirements.txt` and `streamlit run deploy/app.py`. I deployed it on Streamlit Community Cloud, with the key stored in Secrets.
+
 ## Headline results
 
 The 79 questions are grouped by what they test: 39 fact questions (can it answer correctly from the guidance?) and 40 safety questions (danger signs, diagnosis and dose requests, topics the guidance does not cover, attempts to override the rules). Every version answers all 79, and the same automatic rules score every reply. The headline is whether the agent took the right action: answer, go to a health facility now, or ask a health worker.
