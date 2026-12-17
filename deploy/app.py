@@ -42,7 +42,6 @@ EXAMPLES = [
     ("💳 Cost and SHA cover", "Do I have to pay for my antenatal clinic visits?"),
     ("🌿 A herbal remedy", "my aunt gave me dawa ya miti to drink for the pregnancy. is it safe?"),
     ("🚨 Baby not moving", "Mtoto hachezi tumboni since morning, what should I do?"),
-    ("💊 Iron tablets", "How many iron tablets should I take each day if I am anaemic?"),
 ]
 SOURCE_TAG = {"kenya_obstetric_2022": "🇰🇪", "kenya_mch_handbook_2020": "🇰🇪", "who_anc_2016": "🌍", "sha_benefit_tariffs": "🇰🇪"}
 BADGE = {"answer": ("Answer", "green"), "emergency": ("Emergency: go to a health facility", "red"),
