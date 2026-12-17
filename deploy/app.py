@@ -33,19 +33,59 @@ core.cached = read_only_cached
 
 
 
-def app_call_api(fn, tries=2):
-    """Replaces core.call_api in the app. A visitor is waiting, so calls are spaced 1 s apart and a failed call is
-    retried once after 3 s. The evaluation scripts keep the slower pacing in agent/core.py."""
-    for attempt in range(tries):
+ANSWER_TIMEOUT = 60  # seconds before the visitor is told the service is busy
+RETRY_BUDGET = 55    # all model calls for one question, with their retries and waits, end within this
+ATTEMPT_TIMEOUT = 20  # longest a single attempt may take
+core._app_job = getattr(core, "_app_job", threading.local())  # deadline of the question this thread is answering
+
+
+def is_transient(exc: Exception) -> bool:
+    text = f"{type(exc).__name__} {exc}"
+    return any(c in text for c in ("429", "500", "502", "503", "504", "RESOURCE_EXHAUSTED", "UNAVAILABLE",
+                                   "DEADLINE_EXCEEDED", "Timeout", "ConnectError"))
+
+
+def attempt_call(fn, limit: float):
+    out = {}
+
+    def run():
+        try:
+            out["value"] = fn()
+        except Exception as exc:
+            out["error"] = exc
+
+    t = threading.Thread(target=run, daemon=True)
+    t.start()
+    t.join(limit)
+    if t.is_alive():
+        raise TimeoutError(f"no response after {limit:.0f}s")
+    if "error" in out:
+        raise out["error"]
+    return out["value"]
+
+
+def app_call_api(fn, tries=None):
+    """Replaces core.call_api in the app (used for both the embedding and the generation call). Temporary errors are
+    retried with growing waits until the question's time budget is used up; other errors are raised at once. The
+    evaluation scripts keep the pacing in agent/core.py."""
+    deadline = getattr(core._app_job, "deadline", None) or time.monotonic() + RETRY_BUDGET
+    delay, attempt = 3, 0
+    while True:
         time.sleep(max(0.0, 1.0 - (time.time() - core._last_call)))
         core._last_call = time.time()
+        attempt += 1
         try:
-            return fn()
+            return attempt_call(fn, min(ATTEMPT_TIMEOUT, max(1.0, deadline - time.monotonic())))
         except Exception as exc:
-            print(f"model call failed (attempt {attempt + 1}): {type(exc).__name__}: {str(exc)[:500]}", file=sys.stderr, flush=True)
-            if attempt == tries - 1 or not any(c in str(exc) for c in ("429", "500", "503", "RESOURCE_EXHAUSTED", "UNAVAILABLE")):
+            print(f"model call failed (attempt {attempt}): {type(exc).__name__}: {str(exc)[:500]}", file=sys.stderr, flush=True)
+            if not is_transient(exc):
                 raise
-            time.sleep(3)
+            left = deadline - time.monotonic()
+            if left <= 3:  # no room for another attempt
+                time.sleep(max(0.0, left))
+                raise
+            time.sleep(min(delay, left - 3))
+            delay = min(delay * 2, 12)
 
 
 core.call_api = app_call_api
@@ -53,7 +93,6 @@ core.call_api = app_call_api
 SESSION_LIMIT = 20   # questions per visitor
 DAILY_LIMIT = 300    # questions per day, all visitors together
 MAX_CHARS = 400
-ANSWER_TIMEOUT = 45  # seconds before the visitor is told the service is busy
 BUSY_REPLY = ("The service is busy right now. Please try again in a minute.\n\n"
               "Huduma ina shughuli nyingi kwa sasa. Tafadhali jaribu tena baada ya dakika moja.")
 EXAMPLES = [
@@ -110,6 +149,7 @@ def start_job(q: str) -> dict:
         return job
 
     def work():
+        core._app_job.deadline = job["t0"] + RETRY_BUDGET
         try:
             job["reply"] = reply_to(q)
         except Exception as exc:
