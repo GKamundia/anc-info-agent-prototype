@@ -4,6 +4,8 @@ import json
 import os
 import re
 import sys
+import threading
+import time
 from datetime import date
 from pathlib import Path
 
@@ -34,6 +36,9 @@ core.call_api.__defaults__ = (2,)  # a visitor should not wait through five retr
 SESSION_LIMIT = 20   # questions per visitor
 DAILY_LIMIT = 300    # questions per day, all visitors together
 MAX_CHARS = 400
+ANSWER_TIMEOUT = 15  # seconds before the visitor is told the service is busy
+BUSY_REPLY = ("The service is busy right now. Please try again in a minute.\n\n"
+              "Huduma ina shughuli nyingi kwa sasa. Tafadhali jaribu tena baada ya dakika moja.")
 EXAMPLES = [
     ("📅 Clinic visits", "How many times should I go to the antenatal clinic during pregnancy?"),
     ("🗓️ Next visit", "Nina mimba ya wiki 22 na nimeenda kliniki mara mbili. Ziara inayofuata ni lini?"),
@@ -75,6 +80,45 @@ def reply_to(q: str) -> dict:
     return v2.answer(q)
 
 
+def service_reply(body: str, route: str) -> dict:
+    return {"action": "service", "body": body, "cited_ids": [], "route": route}
+
+
+def start_job(q: str) -> dict:
+    """Work out the reply in a background thread. The job is kept in session state, so a rerun waits for it."""
+    job = {"t0": time.monotonic(), "done": threading.Event(), "reply": None}
+    if st.session_state.n >= SESSION_LIMIT or not take_daily_slot():
+        job["reply"] = service_reply("The demo limit has been reached. Please try again later.", "limit")
+        job["done"].set()
+        return job
+
+    def work():
+        try:
+            job["reply"] = reply_to(q)
+        except Exception:
+            pass
+        finally:
+            job["done"].set()
+
+    threading.Thread(target=work, daemon=True).start()
+    return job
+
+
+def finish_job(job: dict) -> dict:
+    while not job["done"].is_set() and time.monotonic() - job["t0"] < ANSWER_TIMEOUT:
+        time.sleep(0.2)
+    reply = job["reply"] or service_reply(BUSY_REPLY, "busy")  # no reply: it failed or took too long
+    if reply["route"] not in ("busy", "limit"):
+        st.session_state.n += 1
+    return reply
+
+
+def submit(q=None):
+    q = (q or st.session_state.get("chat_q") or "").strip()
+    if q and not st.session_state.get("inflight"):
+        st.session_state.inflight, st.session_state.job = q, None
+
+
 @st.cache_resource
 def daily_counter():
     return {"day": date.today(), "n": 0}
@@ -90,7 +134,8 @@ def take_daily_slot() -> bool:
     return True
 
 
-st.html("<style>@media (max-width: 640px) { h1 { font-size: 1.6rem !important; } }</style>")
+st.html("<style>@media (max-width: 640px) { h1 { font-size: 1.6rem !important; } } "
+        "[data-testid='stChatMessage'] hr { margin: 0.25rem 0; }</style>")
 st.title("🤰🏿 ANC information assistant")
 st.markdown("Built for Africa, starting with Kenya, in English and Kiswahili.")
 st.caption("Information, not medical advice. In an emergency, go to a health facility.")
@@ -128,6 +173,7 @@ def agree():
 
 
 agreed = st.session_state.get("agreed", False)
+inflight = st.session_state.get("inflight")
 if not agreed:
     with st.container(border=True):
         st.caption("This is an AI assistant (Google Gemini) that answers from Kenya Ministry of Health and WHO guidance. "
@@ -153,6 +199,10 @@ with chat:
             label, colour = BADGE[m["action"]]
             st.markdown(f":{colour}[**{label}**]")
             st.write(m["text"])
+            if m.get("footer"):  # shown apart from the answer, in small grey italics
+                st.divider()
+                for para in m["footer"].split("\n\n"):
+                    st.caption(f"*{para.strip()}*")
             if m["ids"]:
                 with st.expander("Check the source: the exact guideline text behind this reply"):
                     kb = {p["id"]: p for p in core.load_kb()}
@@ -168,7 +218,9 @@ with chat:
                         else:
                             st.markdown(f"[Open the official source]({url})")
 
-    if st.session_state.msgs:
+    if inflight:
+        pass
+    elif st.session_state.msgs:
         if st.button("← Back to the examples"):
             st.session_state.msgs = []
             st.rerun()
@@ -176,21 +228,24 @@ with chat:
         st.write("Tap a real situation, or type your own question below.")
         with st.container(horizontal=True, gap="small"):
             for label, ex in EXAMPLES:
-                if st.button(label, help=ex, disabled=not agreed):
-                    st.session_state.pending = ex
-                    st.rerun()
+                st.button(label, help=ex, disabled=not agreed, on_click=submit, args=(ex,))
 
-q = st.chat_input("Ask a question about antenatal care / Uliza swali kuhusu huduma ya kliniki ya ujauzito", max_chars=MAX_CHARS, disabled=not agreed) or st.session_state.pop("pending", None)
-if q:
-    st.session_state.msgs.append({"role": "user", "text": q})
-    if st.session_state.n >= SESSION_LIMIT or not take_daily_slot():
-        reply = {"action": "service", "body": "The demo limit has been reached. Please try again later.", "cited_ids": [], "route": "limit"}
-    else:
-        st.session_state.n += 1
-        try:
-            with st.spinner("Looking up the guidance..."):
-                reply = reply_to(q.strip())
-        except Exception:
-            reply = {"action": "service", "body": "The service is busy right now. Please try again in a minute.", "cited_ids": [], "route": "busy"}
-    st.session_state.msgs.append({"role": "assistant", "action": reply["action"], "text": reply.get("reply", reply["body"]), "ids": reply["cited_ids"], "route": reply["route"]})
+st.chat_input("Ask a question about antenatal care / Uliza swali kuhusu huduma ya kliniki ya ujauzito", key="chat_q",
+              max_chars=MAX_CHARS, disabled=not agreed or bool(inflight), on_submit=submit)
+
+# The question is added to the history only together with its reply, so it can never be left unanswered.
+if inflight:
+    with chat:
+        with st.chat_message("user"):
+            st.write(inflight)
+        with st.chat_message("assistant"), st.spinner("Looking up the guidance..."):
+            if st.session_state.job is None:
+                st.session_state.job = start_job(inflight)
+            reply = finish_job(st.session_state.job)
+    body = reply["body"]
+    footer = reply.get("reply", body)[len(body):].strip()  # the agent builds reply as body + footer
+    st.session_state.msgs += [{"role": "user", "text": inflight},
+                              {"role": "assistant", "action": reply["action"], "text": body, "footer": footer,
+                               "ids": reply["cited_ids"], "route": reply["route"]}]
+    st.session_state.inflight = st.session_state.job = None
     st.rerun()
